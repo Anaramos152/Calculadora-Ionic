@@ -1,0 +1,82 @@
+.fondo{
+  --background: #ffd6e7;
+  padding: 20px;
+}
+
+.calculadora{
+  background: #fff0f6;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  padding: 10px;
+}
+
+.resultado{
+  background: #ffe4ef;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: right;
+  font-size: 40px;
+  font-weight: bold;
+  color: #d63384;
+}
+
+.botones{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+ion-button{
+  height: 60px;
+  font-size: 24px;
+  font-weight: bold;
+  --color: white;
+}
+
+.btn-rosa1{
+  --background: #ff4d8d;
+}
+
+.btn-rosa2{
+  --background: #ff80ab;
+}
+
+.btn-rosa3{
+  --background: #ff99c8;
+}
+
+.btn-rosa4{
+  --background: #ffb3d9;
+}
+
+.btn-limpiar{
+  --background: #ff5c8a;
+  margin-top: 10px;
+}
+
+.btn-historial{
+  --background: #ff99bb;
+  margin-top: 10px;
+}
+
+.historial-card{
+  margin-top: 20px;
+  background: #fff0f6;
+  border-radius: 20px;
+}
+
+.historial-item{
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  color: #c2185b;
+  font-weight: bold;
+}
+
+h2{
+  text-align: center;
+  color: #d63384;
+}
